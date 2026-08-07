@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>参考答案阅览室 · Skill</title>
+  <meta name="description" content="参考答案阅览室 WorkBuddy Skill —— 深度阅读策展助手，每日长文、专题策展、参考周刊/月刊、前路人、经典书单与文章精读。">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fafaf9;
+      --text: #1c1917;
+      --muted: #78716c;
+      --line: #e7e5e4;
+      --accent: #292524;
+    }
+    body {
+      font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+    }
+    .font-serif-sc {
+      font-family: 'Noto Serif SC', Georgia, serif;
+    }
+    .highlight {
+      background: linear-gradient(180deg, transparent 60%, rgba(250, 204, 21, 0.35) 60%);
+    }
+    .card {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <main class="max-w-3xl mx-auto px-6 py-20 md:py-28">
+
+    <!-- Hero -->
+    <section class="mb-24 text-center">
+      <p class="text-sm tracking-widest text-stone-500 mb-4 uppercase">WorkBuddy Skill</p>
+      <h1 class="font-serif-sc text-4xl md:text-6xl font-semibold leading-tight mb-6">
+        参考答案阅览室
+      </h1>
+      <p class="text-lg md:text-xl text-stone-600 font-light leading-relaxed max-w-2xl mx-auto mb-10">
+        一个主张“反碎片化阅读”的深度阅读策展助手。<br>
+        每天一篇深度长文，每周一期泛读周刊，每月一期主题月刊。<br>
+        和 5 万+ 同路人一起，搭建可复利的知识体系。
+      </p>
+      <div class="flex flex-wrap justify-center gap-3 text-sm">
+        <a href="#install" class="px-5 py-2.5 bg-stone-900 text-white rounded-full hover:bg-stone-700 transition">安装 Skill</a>
+        <a href="#demo" class="px-5 py-2 border border-stone-300 rounded-full hover:border-stone-500 transition">查看示例</a>
+      </div>
+    </section>
+
+    <!-- Principles -->
+    <section class="mb-24">
+      <h2 class="font-serif-sc text-2xl md:text-3xl font-semibold mb-10 text-center">筛选原则</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="card bg-white border border-stone-200 p-8 rounded-2xl">
+          <div class="text-2xl mb-4">◉</div>
+          <h3 class="font-serif-sc text-xl font-semibold mb-3">有益的，而非吸睛的</h3>
+          <p class="text-stone-600 leading-relaxed text-sm">18 个人生课题，有意识地设计自己的工作和生活，而非追逐流量标题。</p>
+        </div>
+        <div class="card bg-white border border-stone-200 p-8 rounded-2xl">
+          <div class="text-2xl mb-4">◉</div>
+          <h3 class="font-serif-sc text-xl font-semibold mb-3">一手的，而非转述的</h3>
+          <p class="text-stone-600 leading-relaxed text-sm">来自 200+ 顶级实践者的一手内容，引用原文、原话、原问题。</p>
+        </div>
+        <div class="card bg-white border border-stone-200 p-8 rounded-2xl">
+          <div class="text-2xl mb-4">◉</div>
+          <h3 class="font-serif-sc text-xl font-semibold mb-3">经典的，而非流行的</h3>
+          <p class="text-stone-600 leading-relaxed text-sm">经典内容更具备穿越周期的能力，优先推荐经过时间检验的思想。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modules -->
+    <section class="mb-24">
+      <h2 class="font-serif-sc text-2xl md:text-3xl font-semibold mb-10 text-center">能力模块</h2>
+      <div class="grid md:grid-cols-2 gap-5">
+        <div class="card bg-white border border-stone-200 p-6 rounded-xl flex items-start gap-4">
+          <span class="text-2xl">📖</span>
+          <div>
+            <h3 class="font-semibold text-lg mb-1">每日深度长文</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">生成“信息食谱”式长文推荐：标题、作者、核心论点、关键摘录与阅读理由。</p>
+          </div>
+        </div>
+        <div class="card bg-white border border-stone-200 p-6 rounded-xl flex items-start gap-4">
+          <span class="text-2xl">📂</span>
+          <div>
+            <h3 class="font-semibold text-lg mb-1">领域专题策展</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">围绕商业、科技、产品、人文、思维、效率等领域整理专题清单。</p>
+          </div>
+        </div>
+        <div class="card bg-white border border-stone-200 p-6 rounded-xl flex items-start gap-4">
+          <span class="text-2xl">📰</span>
+          <div>
+            <h3 class="font-semibold text-lg mb-1">参考周刊</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">每周一期泛读周刊，覆盖商业/科技/产品/人文/思维/效率。</p>
+          </div>
+        </div>
+        <div class="card bg-white border border-stone-200 p-6 rounded-xl flex items-start gap-4">
+          <span class="text-2xl">🗓️</span>
+          <div>
+            <h3 class="font-semibold text-lg mb-1">参考月刊</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">每月一期主题月刊，帮助建立对世界更系统的认知。</p>
+          </div>
+        </div>
+        <div class="card bg-white border border-stone-200 p-6 rounded-xl flex items-start gap-4">
+          <span class="text-2xl">🧭</span>
+          <div>
+            <h3 class="font-semibold text-lg mb-1">前路人</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">介绍 200+ 顶级实践者中的某一位，提炼身份标签、核心观点与思考问题。</p>
+          </div>
+        </div>
+        <div class="card bg-white border border-stone-200 p-6 rounded-xl flex items-start gap-4">
+          <span class="text-2xl">📚</span>
+          <div>
+            <h3 class="font-semibold text-lg mb-1">参考书</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">基于“经典、穿越周期”原则推荐书单与阅读时机。</p>
+          </div>
+        </div>
+        <div class="card bg-white border border-stone-200 p-6 rounded-xl flex items-start gap-4">
+          <span class="text-2xl">📅</span>
+          <div>
+            <h3 class="font-semibold text-lg mb-1">每日日历</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">生成日期、名言、出处、宜/忌、历史上的今天。</p>
+          </div>
+        </div>
+        <div class="card bg-white border border-stone-200 p-6 rounded-xl flex items-start gap-4">
+          <span class="text-2xl">✍️</span>
+          <div>
+            <h3 class="font-semibold text-lg mb-1">文章精读</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">对用户提供的文章进行摘要、结构划分、重点高亮、概念解释与延伸问题。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Triggers -->
+    <section class="mb-24 bg-white border border-stone-200 rounded-2xl p-8 md:p-10">
+      <h2 class="font-serif-sc text-2xl font-semibold mb-6">触发词</h2>
+      <div class="flex flex-wrap gap-2">
+        <span class="px-3 py-1.5 bg-stone-100 text-stone-700 rounded-full text-sm">参考答案阅览室</span>
+        <span class="px-3 py-1.5 bg-stone-100 text-stone-700 rounded-full text-sm">深度阅读</span>
+        <span class="px-3 py-1.5 bg-stone-100 text-stone-700 rounded-full text-sm">信息食谱</span>
+        <span class="px-3 py-1.5 bg-stone-100 text-stone-700 rounded-full text-sm">参考周刊</span>
+        <span class="px-3 py-1.5 bg-stone-100 text-stone-700 rounded-full text-sm">参考月刊</span>
+        <span class="px-3 py-1.5 bg-stone-100 text-stone-700 rounded-full text-sm">帮我策展</span>
+        <span class="px-3 py-1.5 bg-stone-100 text-stone-700 rounded-full text-sm">前路人</span>
+        <span class="px-3 py-1.5 bg-stone-100 text-stone-700 rounded-full text-sm">经典书单</span>
+        <span class="px-3 py-1.5 bg-stone-100 text-stone-700 rounded-full text-sm">每日一句</span>
+        <span class="px-3 py-1.5 bg-stone-100 text-stone-700 rounded-full text-sm">帮我精读</span>
+      </div>
+    </section>
+
+    <!-- Demo -->
+    <section id="demo" class="mb-24">
+      <h2 class="font-serif-sc text-2xl md:text-3xl font-semibold mb-10 text-center">使用示例</h2>
+      <div class="bg-white border border-stone-200 rounded-2xl p-8 md:p-10">
+        <p class="text-stone-500 text-sm mb-3">用户输入</p>
+        <p class="text-stone-900 mb-8 pb-6 border-b border-stone-100">帮我做一份关于“如何做出好决策”的专题。</p>
+
+        <p class="text-stone-500 text-sm mb-3">Skill 输出</p>
+        <div class="prose prose-stone max-w-none text-stone-800">
+          <p class="text-xl font-serif-sc font-semibold mb-2">📂 领域专题：如何做出好决策</p>
+          <p class="text-stone-600 mb-6">导语：好决策不是灵光一现，而是一套可练习的思考系统。</p>
+          <ol class="list-decimal list-inside space-y-4 text-sm md:text-base">
+            <li>
+              <strong>《决策的艺术》</strong><br>
+              <span class="text-stone-500">分类：思维 / 方法</span><br>
+              把复杂决策拆分为问题、目标、备选方案、结果、权衡、不确定性六个要素。
+            </li>
+            <li>
+              <strong>丹尼尔·卡尼曼 —— 快思考与慢思考</strong><br>
+              <span class="text-stone-500">分类：心理学 / 认知</span><br>
+              理解系统 1 的直觉与系统 2 的理性如何交替作用，是避免决策偏差的前提。
+            </li>
+            <li>
+              <strong>瑞·达利欧 —— 极度透明与可信度加权</strong><br>
+              <span class="text-stone-500">分类：组织 / 管理</span><br>
+              把“谁更可信”变成可量化的权重，而非依赖职位或嗓门。
+            </li>
+            <li>
+              <strong>《思考，快与慢》</strong><br>
+              <span class="text-stone-500">分类：参考书</span><br>
+              卡尼曼对直觉与理性决策机制最系统的总结。
+            </li>
+          </ol>
+          <p class="mt-6 text-sm text-stone-600 border-t border-stone-100 pt-4">
+            <span class="font-semibold">延伸阅读建议：</span>下周可以用一个真实的小决策练习“写决策日志”，记录选项、预期结果与实际结果。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install -->
+    <section id="install" class="mb-24">
+      <h2 class="font-serif-sc text-2xl md:text-3xl font-semibold mb-10 text-center">安装到 WorkBuddy</h2>
+      <div class="bg-stone-900 text-stone-100 rounded-2xl p-8 md:p-10">
+        <ol class="space-y-5 text-sm md:text-base leading-relaxed">
+          <li class="flex gap-3">
+            <span class="font-mono text-stone-400">1</span>
+            <span>将本仓库中的 <code class="bg-stone-800 px-1.5 py-0.5 rounded text-stone-200">SKILL.md</code> 复制到你的 WorkBuddy skills 目录（通常是 <code class="bg-stone-800 px-1.5 py-0.5 rounded text-stone-200">~/.workbuddy/skills/reference-answer-reading-room/</code>）。</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="font-mono text-stone-400">2</span>
+            <span>重启 WorkBuddy 或刷新 skills 列表，使 skill 生效。</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="font-mono text-stone-400">3</span>
+            <span>在对话中输入触发词，例如：<em class="text-white">“帮我做一份关于产品思维的专题”</em>。</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Files -->
+    <section class="mb-24 bg-white border border-stone-200 rounded-2xl p-8 md:p-10">
+      <h2 class="font-serif-sc text-2xl font-semibold mb-6">仓库文件</h2>
+      <ul class="space-y-3 text-sm text-stone-700">
+        <li class="flex items-center gap-3">
+          <span class="text-stone-400">└</span>
+          <code class="bg-stone-100 px-2 py-1 rounded">SKILL.md</code>
+          <span class="text-stone-500">完整 skill 定义与执行流程</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <span class="text-stone-400">└</span>
+          <code class="bg-stone-100 px-2 py-1 rounded">prompt.md</code>
+          <span class="text-stone-500">可直接复制使用的提示词</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <span class="text-stone-400">└</span>
+          <code class="bg-stone-100 px-2 py-1 rounded">index.html</code>
+          <span class="text-stone-500">本展示页面</span>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-stone-200 py-10 text-center text-stone-500 text-sm">
+    <p>参考答案阅览室 · Skill</p>
+    <p class="mt-1">由 WorkBuddy 深度阅读策展助手驱动</p>
+  </footer>
+
+</body>
+</html>
